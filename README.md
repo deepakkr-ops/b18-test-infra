@@ -23,9 +23,11 @@ b18-test-infra/
 ├── 📂 envirnoments/                     # 🌐 Environment-specific configurations
 │   ├── 🛠️ preprod/                      # 🧪 Pre-production environment setup
 │   │   ├── 📄 main.tf                   # ⚙️ Pre-prod module calls
+│   │   ├── 📄 provider.tf               # 🔌 Azure provider configuration
 │   │   └── 📄 terraform.tfvars          # 📝 Pre-prod variable values
 │   └── 🏭 prod/                         # 🚀 Production environment setup (staging/stub)
 │       ├── 📄 main.tf                   # ⚙️ Prod module calls
+│       ├── 📄 provider.tf               # 🔌 Azure provider configuration
 │       ├── 📄 terraform.tfvars          # 📝 Prod variable values
 │       └── 📄 variable.tf               # 📋 Prod variable definitions
 └── 📂 modules/                          # 🧩 Reusable Terraform modules
